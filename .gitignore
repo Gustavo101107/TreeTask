@@ -1,0 +1,14 @@
+from predict import executar_previsao
+
+
+def main():
+    print("========================")
+    print("       TREETASK")
+    print("========================")
+    print("Bem-vindo ao sistema de previsão de atrasos!\n")
+
+    executar_previsao()
+
+
+if _name_ == "_main_":
+    main()
