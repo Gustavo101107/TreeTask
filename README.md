@@ -44,7 +44,7 @@ TreeTask/
 ├── README.md
 └── requirements.txt
 
-Como executar
+## Como executar
 
 1. Clone o repositório:
 
@@ -58,10 +58,15 @@ cd TreeTask
 
 pip install -r requirements.txt
 
-4. Execute o sistema:
+4. Execute a interface gráfica:
 
-python src/main.py
+python src/interface.py
 
-Objetivo acadêmico
+## Funcionalidades da interface
 
-O TreeTask foi desenvolvido com o objetivo de aplicar conhecimentos de Python, Machine Learning e Estruturas de Dados, demonstrando como essas tecnologias podem trabalhar juntas em uma aplicação prática.
+- Inserção dos dados da tarefa.
+- Seleção do percentual de progresso.
+- Seleção do nível de dificuldade.
+- Definição das horas disponíveis por dia.
+- Previsão do risco de atraso utilizando Machine Learning.
+- Exibição visual do resultado da análise.
